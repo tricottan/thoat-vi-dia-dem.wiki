@@ -14,7 +14,29 @@ Thành phần của thuốc được bào chế từ 100% thiên nhiên, thu há
 
 Chúng tôi luôn dõi theo người bệnh trong quá trình điều trị bệnh, gọi điện thăm hỏi sau mỗi liệu trình điều trị. Rất nhiều người bệnh đã bất ngờ khỏi hẳn sau 1 liệu trình. Những người bị nặng, lâu năm thì cần kiên trì dùng thêm 2-3 liệu trình mới khỏi hẳn. 
 
-Nếu bạn cũng muốn được chữa khỏi căn bệnh này nhanh chóng, hãy liên trực trực tiếp với chúng tôi theo số điện thoại 0961666383 hoặc truy cập vào website: [http://tricottan.com](http://tricottan.com)
+
+**Tại sao bạn nên sử dụng Trị Cốt Tán của Nhà Thuốc Hải Sáu?**
+
+Nếu để bệnh càng ngày càng kéo dài, bạn sẽ phải đối mặt với những biến chứng nguy hiểm, bại liệt trong một ngày không xa. Chính vì vậy bạn cần điều trị ngay từ bây giờ để nhanh chóng đẩy lùi bệnh thoát vị đĩa đệm tận gốc, không lo tái phát, tăng cường sức khỏe xương khớp, cột sống
+
+Chúng tôi, Nhà thuốc Hải Sáu là những lương y với tấm lòng cao cả, luôn coi trọng chữa “Tâm” khi chữa bệnh bốc thuốc cho người bệnh, đã nhận được nhiều bằng khen và giải thưởng chân quý như “Bảng Vàng Danh Dự”, “Sản phẩm Xanh vì sức khỏe người Việt”
+
+Nguồn nguyên liệu thảo dược đảm bảo an toàn, chất lượng được thu hái trực tiếp từ rừng nguyên sinh, trải qua nhiều công đoạn chế biến và bảo quản cận thận
+
+Nếu bạn chưa từng thử sử dụng các bài thuốc Đông y thì cũng đừng ngần ngại trao cho mình cơ hội chữa khỏi bệnh thoát vị đĩa đệm từ hướng đi mới, chắc chắn bạn sẽ hoàn toàn bất ngờ với hiệu quả mà bài thuốc Trị Cốt Tán mang lại
+
+Rất nhiều người bệnh sau khi sử dụng Trị Cốt Tán đều tỏ ra nuối tiếc và đều phải thốt lên rằng “tại sao không biết đến sản phẩm này sớm hơn” và bạn cũng sẽ không phải chịu đơn đớn kéo dài đến tận bây giờ, tốn nhiều công sức và tiền của đến vậy.
+Nếu bạn còn đang nghi ngờ, phân vân hay chưa tin, hãy liên hệ ngay với chúng tôi để được giải đáp mọi nghi ngờ cho bạn.
+Với phương châm điều trị an toàn, dứt điểm tận gốc, tăng cường sức khỏe xương khớp, cột sống.
+
+Hãy nhanh chóng liên hệ với chúng tôi và 1 lần dùng thử sản phẩm Trị Cốt Tán
+
+Bạn có thể tiết kiệm thời gian, công sức, tiền bạc hiệu quả, không phải chịu đêm bất kỳ đơn đớn nào vì chúng tôi mang đến cho bạn cơ hội chữa thoát vị đĩa đệm khỏi tận gốc.
+
+Rất có thể căn bệnh này đang ảnh hưởng đến chính công việc, tạo ra gánh nặng cho người thân và gia đình của bạn
+Chính vì thế, đừng ngại ngần chia sẻ với chúng tôi ngay hôm ngay. Đừng lãng phí thời gian nữa! Hãy gọi ngay tới hotline 0961666383 để tiếp tục cuộc sống trọn vẹn, hạnh phúc bên giai đình của bạn. Xem thông tin chi tiết tại website: [http://tricottan.com](http://tricottan.com)
+
+
 
 
 
