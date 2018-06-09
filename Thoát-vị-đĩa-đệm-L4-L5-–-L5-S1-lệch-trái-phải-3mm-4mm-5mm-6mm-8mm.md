@@ -20,6 +20,8 @@ Thoát vị đĩa đệm L4/L5 và L5/S1 gây hẹp ống sống và chèn ép r
 
 Lồi đĩa đệm trung tâm tầng L4 L5, chèn ép khoang dưới nhện, không chèn ép rễ thần kinh hai bên.
 
+![thoát vị đĩa đệm l4 l5](http://tricottan.com/wp-content/uploads/2017/07/dieu-tri-thoat-vi-dia-dem-that-lung-copy.jpg)
+
 **## Hướng dẫn chăm sóc và điều trị thoát vị đĩa đệm L4/L5 – L5/S1**
 
 Dưới đây là một số lưu ý trong sinh hoạt, vận động hàng ngay mà người bị bệnh thoát vị đĩa đệm để bạn đọc tham khảo:
