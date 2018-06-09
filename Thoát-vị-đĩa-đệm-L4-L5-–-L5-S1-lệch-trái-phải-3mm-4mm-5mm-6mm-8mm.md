@@ -1,10 +1,10 @@
-Khi mà tình trạng thoát vị đĩa đệm gây chèn ép rễ thần kinh, hẹp ống sống thì tình trạng bệnh đang ở mức đáng báo động và cần được điều trị ngay nếu không muốn bị bại liệt
+Khi mà tình trạng thoát vị đĩa đệm gây chèn ép rễ thần kinh, hẹp ống sống thì tình trạng bệnh đang ở mức đáng báo động và cần được điều trị ngay nếu không muốn bị bại liệt.
 
-Tình trạng bệnh chủ yếu hiện nay được thống kê cho biết, đa số người bệnh bị thoát vị đĩa đệm L4/L5 và L5/S1 ở thể trung tâm và bị lệch trái phải 3mm, 4mm, 5mm, 6mm, 7mm, 8mm. Trường hợp từ 7mm trở nên được coi là bị nặng gây khó khăn cho việc điều trị
+Tình trạng bệnh chủ yếu hiện nay được thống kê cho biết, đa số người bệnh bị thoát vị đĩa đệm L4/L5 và L5/S1 ở thể trung tâm và bị lệch trái phải 3mm, 4mm, 5mm, 6mm, 7mm, 8mm. Trường hợp từ 7mm trở nên được coi là bị nặng gây khó khăn cho việc điều trị.
 
-Thoát vị kèm theo mảnh vỡ của đĩa đệm và mảnh vỡ này lồi xuống dưới ra sau vào lòng ống tủy ở vị trí trung tâm, lệch sang trái, phải gây hẹp ống sống
+Thoát vị kèm theo mảnh vỡ của đĩa đệm và mảnh vỡ này lồi xuống dưới ra sau vào lòng ống tủy ở vị trí trung tâm, lệch sang trái, phải gây hẹp ống sống.
 
-Đường cong sinh lý ở cột sống lưng bị thay đổi và mất đi
+Đường cong sinh lý ở cột sống lưng bị thay đổi và mất đi gây đau nhức, tê bì khó chịu...
 
 **Dưới đây là một số tình trạng bệnh cũng thường gặp khác:**
 
