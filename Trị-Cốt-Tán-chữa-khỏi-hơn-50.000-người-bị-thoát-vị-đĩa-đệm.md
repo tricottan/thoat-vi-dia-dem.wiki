@@ -14,7 +14,7 @@ Thành phần của thuốc được bào chế từ 100% thiên nhiên, thu há
 
 Chúng tôi luôn dõi theo người bệnh trong quá trình điều trị bệnh, gọi điện thăm hỏi sau mỗi liệu trình điều trị. Rất nhiều người bệnh đã bất ngờ khỏi hẳn sau 1 liệu trình. Những người bị nặng, lâu năm thì cần kiên trì dùng thêm 2-3 liệu trình mới khỏi hẳn. 
 
->_ Bạn đang cảm thấy [khó chịu với 12 triệu chứng thoát vị đĩa đệm này](http://tricottan.com/trieu-chung-thoat-vi-dia-dem/), khiến bạn đứng ngồi không yên, nằm vẫn cảm thấy đau. Hãy thử ngay [4 tư thế nằm giúp giảm đau, ngăn ngừa tổn thương cho đĩa đệm](http://tricottan.com/4-tu-ngu-tot-cho-nguoi-bi-thoat-vi-dia-dem/)_.
+>_ _Bạn đang cảm thấy [khó chịu với 12 triệu chứng thoát vị đĩa đệm này](http://tricottan.com/trieu-chung-thoat-vi-dia-dem/), khiến bạn đứng ngồi không yên, nằm vẫn cảm thấy đau. Hãy thử ngay [4 tư thế nằm giúp giảm đau, ngăn ngừa tổn thương cho đĩa đệm](http://tricottan.com/4-tu-ngu-tot-cho-nguoi-bi-thoat-vi-dia-dem/)__.
 
 **Tại sao bạn nên sử dụng Trị Cốt Tán của Nhà Thuốc Hải Sáu?**
 
