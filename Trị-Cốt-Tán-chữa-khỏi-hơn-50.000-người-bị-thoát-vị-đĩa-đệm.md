@@ -35,9 +35,11 @@ Hãy nhanh chóng liên hệ với chúng tôi và 1 lần dùng thử sản ph�
 Bạn có thể tiết kiệm thời gian, công sức, tiền bạc hiệu quả, không phải chịu thêm bất kỳ đơn đớn nào vì chúng tôi mang đến cho bạn cơ hội chữa thoát vị đĩa đệm khỏi tận gốc.
 
 Rất có thể căn bệnh này đang ảnh hưởng đến chính công việc, tạo ra gánh nặng cho người thân và gia đình của bạn
-Chính vì thế, đừng ngại ngần chia sẻ với chúng tôi ngay hôm ngay. 
+
+Chính vì thế, đừng ngại ngần chia sẻ với chúng tôi ngay hôm nay. 
 
 Đừng lãng phí thời gian nữa! Hãy gọi ngay tới hotline **0961666383** để tiếp tục cuộc sống trọn vẹn, hạnh phúc bên giai đình của bạn. Xem thông tin chi tiết tại website: [http://tricottan.com](http://tricottan.com)
+
 
 
 
