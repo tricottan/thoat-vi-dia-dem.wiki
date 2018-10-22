@@ -77,3 +77,9 @@ Dưới đây là một số lưu ý trong sinh hoạt, vận động hàng ngay
 Muốn chữa khỏi được căn bệnh này, hãy luôn nhớ rằng việc tập luyện kiên trì và đều đặn két hợp với ăn kiêng lành mạnh, kiêng khem cẩn thận giúp làm giảm triệu chứng chứng thoát vị đĩa đệm; hỗ trợ hồi phục các tổn thương nhanh chóng.
 
 Chúc bạn sức khỏe và mau chóng khỏi bệnh!
+
+**Nguồn tham khảo:**
+
+[https://www.mayoclinic.org/diseases-conditions/herniated-disk/symptoms-causes/syc-20354095](https://www.mayoclinic.org/diseases-conditions/herniated-disk/symptoms-causes/syc-20354095)
+[https://orthoinfo.aaos.org/en/diseases--conditions/herniated-disk-in-the-lower-back/](https://orthoinfo.aaos.org/en/diseases--conditions/herniated-disk-in-the-lower-back/)
+[https://orthoinfo.aaos.org/en/diseases--conditions/herniated-disk-in-the-lower-back/](https://orthoinfo.aaos.org/en/diseases--conditions/herniated-disk-in-the-lower-back/)
