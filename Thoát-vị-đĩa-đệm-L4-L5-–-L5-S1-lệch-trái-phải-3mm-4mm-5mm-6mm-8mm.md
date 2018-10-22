@@ -23,11 +23,13 @@ Lồi đĩa đệm trung tâm tầng L4 L5, chèn ép khoang dưới nhện, kh�
 ![thoát vị đĩa đệm l4 l5](http://tricottan.com/wp-content/uploads/2017/07/dieu-tri-thoat-vi-dia-dem-that-lung-copy.jpg)
 
 **Nguyên nhân gây bệnh **
-Nguyên nhân gây thoát vị đĩa đệm cột sống thắt lưng L4 L5 S1 được các chuyên gia WebMD nhận định là do:
+
+Nguyên nhân gây thoát vị đĩa đệm cột sống thắt lưng L4 L5 S1 được các chuyên gia [WebMD](https://www.webmd.com) nhận định là do:
 Đĩa đệm bị thoái hóa
 Đây là quy luật của thời gian, tuổi càng cao sẽ khiến đĩa đệm cột sống bị thoái hóa, bị mất nước và dưỡng chất cần thiết, không còn được chắc khỏe, dẻo dai, trở nên giòn, xơ cứng. Chỉ cần tác động mạnh vào cột sống khiến cho đĩa đệm bị rách, rạn nứt và trượt khỏi vị trí ban đầu, chui vào ống sống và chèn ép các rễ thần kinh.
 Lao động, vận động sai tư thế
 Việc vận động mạnh và mang vật nặng sai tư thế, ngồi làm việc lâu ở một tư thế không đi lại cũng khiến cột sống lưng tổn thương, đây là nguyên nhân gây thoát vị đĩa đệm khá phổ biến.
+
 Các nguyên nhân khác:
 + Giới tính: Đàn ông trong độ tuổi từ 20 đến 50 có nhiều khả năng bị thoát vị đĩa đệm nhất.
 + Nâng vật không đúng cách: Sử dụng cơ lưng của bạn thay vì chân của bạn để nâng vật nặng có thể gây ra thoát vị. Xoắn người trong khi bạn nâng cũng có thể làm cho lưng của bạn dễ bị tổn thương. Nâng bằng chân, không phải lưng có thể bảo vệ cột sống của bạn.
@@ -38,6 +40,7 @@ Các hoạt động lặp đi lặp lại làm tăng áp lực lên cột sống
 + Hút thuốc: Hút thuốc làm giảm nguồn cung cấp oxy, máu đến đĩa đệm và gây thoái hóa nhanh hơn.
 
 **Triệu chứng**
+
 Hầu hết các trường hợp bị thoát vị vùng L4 L5 S1, đau thắt lưng là triệu chứng đầu tiên khi đĩa đệm bị tổn thương. Cơn đau này có thể kéo dài trong vài ngày, hoặc kéo dài âm ỉ. Các triệu chứng khác có thể bao gồm:
 Đau thần kinh toạ: Xuất hiện cơn đau dữ dội, thường xuyên kéo dài từ thắt lưng xuống mông, sau đùi, một chân hoặc 2 chân. 
 Tê bì hoặc cảm giác ngứa ran ở chân hoặc bàn chân
