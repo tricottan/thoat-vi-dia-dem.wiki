@@ -78,8 +78,3 @@ Muốn chữa khỏi được căn bệnh này, hãy luôn nhớ rằng việc t
 
 Chúc bạn sức khỏe và mau chóng khỏi bệnh!
 
-**Nguồn tham khảo:**
-
-[https://www.mayoclinic.org/diseases-conditions/herniated-disk/symptoms-causes/syc-20354095](https://www.mayoclinic.org/diseases-conditions/herniated-disk/symptoms-causes/syc-20354095)
-[https://orthoinfo.aaos.org/en/diseases--conditions/herniated-disk-in-the-lower-back/](https://orthoinfo.aaos.org/en/diseases--conditions/herniated-disk-in-the-lower-back/)
-[https://www.nhs.uk/conditions/slipped-disc/](https://www.nhs.uk/conditions/slipped-disc/)
