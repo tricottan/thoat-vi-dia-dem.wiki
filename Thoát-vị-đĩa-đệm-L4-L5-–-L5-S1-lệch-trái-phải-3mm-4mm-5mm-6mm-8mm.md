@@ -74,7 +74,7 @@ Dưới đây là một số lưu ý trong sinh hoạt, vận động hàng ngay
 
 – Tập các tư thế làm việc (ngồi, đứng) thích hợp và thoải mái nhất. Ví dụ: khi ngồi nên ngồi thẳng lưng nên kê thêm gối mỏng sau lưng; khi điều khiển ôtô chọn tư thế không làm đau, mỏi lưng; các bạn làm việc văn phòng nên đứng lên đi lại (giải lao, lấy nước uống, đi vệ sinh…) sau mỗi tiếng làm việc.
 
-Đây là [10 thông tin về bệnh thoát vị đĩa đệm cột sống lưng](https://github.com/tricottan/thoat-vi-dia-dem/wiki/10-th%C3%B4ng-tin-v%E1%BB%81-b%E1%BB%87nh-tho%C3%A1t-v%E1%BB%8B-%C4%91%C4%A9a-%C4%91%E1%BB%87m-c%E1%BB%99t-s%E1%BB%91ng-l%C6%B0ng-b%E1%BA%A1n-c%E1%BA%A7n-bi%E1%BA%BFt) bạn phải biết nếu muốn chữa khỏi được bệnh
+> Đây là [10 thông tin về bệnh thoát vị đĩa đệm cột sống lưng](https://github.com/tricottan/thoat-vi-dia-dem/wiki/10-th%C3%B4ng-tin-v%E1%BB%81-b%E1%BB%87nh-tho%C3%A1t-v%E1%BB%8B-%C4%91%C4%A9a-%C4%91%E1%BB%87m-c%E1%BB%99t-s%E1%BB%91ng-l%C6%B0ng-b%E1%BA%A1n-c%E1%BA%A7n-bi%E1%BA%BFt) bạn phải biết nếu muốn chữa khỏi được bệnh
 
 Muốn chữa khỏi được căn bệnh này, hãy luôn nhớ rằng việc tập luyện kiên trì và đều đặn két hợp với ăn kiêng lành mạnh, kiêng khem cẩn thận giúp làm giảm triệu chứng chứng thoát vị đĩa đệm; hỗ trợ hồi phục các tổn thương nhanh chóng.
 
