@@ -1,4 +1,4 @@
-**Trị Cốt Tán có tốt không và có thể điều trị dứt điểm căn bệnh thoát vị đĩa đệm này hay không hãy cùng tìm hiểu chi tiết qua bài viết dưới đây.**
+**[Trị Cốt Tán](https://tricottan.com) có tốt không và có thể điều trị dứt điểm căn bệnh thoát vị đĩa đệm này hay không hãy cùng tìm hiểu chi tiết qua bài viết dưới đây.**
 
 Tổng tin tổng quan
 
@@ -56,3 +56,4 @@ Các chứng nhận
 + Giấy khen, bằng khen của Ủy ban Mặt trận Tổ quốc Việt Nam, Hội Đông y Việt Nam…
 + TOP 100 SAO VÀNG THƯƠNG HIỆU VIỆT NAM
 ![TRỊ CỐT TÁN](https://tricottan.com/wp-content/uploads/2019/06/sao-vang-dat-viet.png)
+Nếu bạn còn có những băn khoăn, thắc mắc nào khác, hãy gọi ngay tới hotline 0961666383 để được tư vấn và hướng dẫn điều trị hiệu quả nhất.
