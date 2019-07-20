@@ -1,4 +1,4 @@
-Trị Cốt Tán có tốt không và có thể điều trị dứt điểm căn bệnh thoát vị đĩa đệm này hay không hãy cùng tìm hiểu chi tiết qua bài viết dưới đây.
+**Trị Cốt Tán có tốt không và có thể điều trị dứt điểm căn bệnh thoát vị đĩa đệm này hay không hãy cùng tìm hiểu chi tiết qua bài viết dưới đây.**
 
 Tổng tin tổng quan
 
@@ -40,6 +40,7 @@ Chỉ sau 1 liệu trình điều trị người bệnh đã cảm thấy bệnh
 
 Sau 2-3 liệu trình điều trị, người bệnh không còn cảm thấy đau nhức, có thể hoạt động đi lại bình thường và ngăn ngừa tái phát. Thậm chí có những trường hợp teo cơ, không đi lại được, sau khi dùng Trị Cốt Tán đã có thể đi lại được bình thường.
 Không chỉ giúp điều trị bệnh mà còn tăng cường sức khỏe sương khớp, cột sống, bổ sung dưỡng chất cần thiết và phòng ngừa các bệnh về xương khớp, cột sống
+![trị cốt tán](https://tricottan.com/wp-content/uploads/2018/02/tri-cot-tan.jpg)
 
 NÂNG CAO THỂ TRẠNG, KHỎI BỆNH LÂU DÀI
 
@@ -53,3 +54,5 @@ Các chứng nhận
 + “Sản phẩm Xanh vì sức khỏe người Việt” của Viện chính sách pháp luật và quản lý.
 + Đón nhận Bảng vàng danh dự và Cúp kỷ niệm trong chương trình Vinh danh Nhà thuốc y học cổ truyền uy tín vì sức khỏe Cộng đồng năm 2014.
 + Giấy khen, bằng khen của Ủy ban Mặt trận Tổ quốc Việt Nam, Hội Đông y Việt Nam…
++ TOP 100 SAO VÀNG THƯƠNG HIỆU VIỆT NAM
+![TRỊ CỐT TÁN](https://tricottan.com/wp-content/uploads/2019/06/sao-vang-dat-viet.png)
